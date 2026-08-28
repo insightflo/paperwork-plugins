@@ -74,28 +74,33 @@ UI는 이 사실을 그대로 표기하며, 각 디스패치의 성공/실패는
 
 ### 1. 파일 복사
 
-이 저장소의 `pc-bridge-mac/`이 배포 원본입니다. PC의 `~/.pc-bridge/bridge/`로 복사합니다:
+이 저장소의 `pc-bridge-mac/`이 배포 원본입니다. PC의 `$HOME/.pc-bridge/bridge/`로 복사합니다 (전체 경로 예시):
 
 ```sh
-mkdir -p ~/.pc-bridge/bridge/state
-cp -r pc-bridge-mac/bridge_server.py pc-bridge-mac/handlers pc-bridge-mac/pc-bridge-tunnel.sh ~/.pc-bridge/bridge/
-cp pc-bridge-mac/tail_channel.py ~/.pc-bridge/
-chmod +x ~/.pc-bridge/bridge/handlers/*
+# 저장소 위치 (예: /Users/dev/orca/workspaces/papercompany-plugins/pc-bridge)
+REPO=/Users/dev/orca/workspaces/papercompany-plugins/pc-bridge
+mkdir -p $HOME/.pc-bridge/bridge/state
+cp -r $REPO/pc-bridge-mac/bridge_server.py $REPO/pc-bridge-mac/handlers $REPO/pc-bridge-mac/pc-bridge-tunnel.sh $HOME/.pc-bridge/bridge/
+cp $REPO/pc-bridge-mac/tail_channel.py $HOME/.pc-bridge/
+chmod +x $HOME/.pc-bridge/bridge/handlers/*
+# 실제 전체 경로: $HOME/.pc-bridge/bridge/bridge_server.py, $HOME/.pc-bridge/tail_channel.py
 ```
 
 ### 2. 키 설정 (서버와 PC가 같은 키)
 
 ```sh
-echo 'PC_BRIDGE_KEY=여기에_긴_랜덤_문자열' > ~/.pc-bridge/bridge/state/bridge.env
-chmod 600 ~/.pc-bridge/bridge/state/bridge.env
+echo 'PC_BRIDGE_KEY=여기에_긴_랜덤_문자열' > $HOME/.pc-bridge/bridge/state/bridge.env
+chmod 600 $HOME/.pc-bridge/bridge/state/bridge.env
+# 실제 전체 경로: $HOME/.pc-bridge/bridge/state/bridge.env
+# 보드 플러그인 설정에도 같은 값을 webhookKey(또는 webhookKeyRef)로 넣기
 # 보드 플러그인 설정에도 같은 값을 webhookKey(또는 webhookKeyRef)로 넣기
 ```
 
-같은 키가 **서버 플러그인 설정**과 **PC `bridge.env`**에 있어야 인증이 됩니다.
+같은 키가 **서버 플러그인 설정**과 **PC `$HOME/.pc-bridge/bridge/state/bridge.env`**에 있어야 인증이 됩니다.
 
 ### 3. 핸들러 추가
 
-`~/.pc-bridge/bridge/handlers/<이름>`에 실행 파일을 만들면 됩니다. 규약:
+`$HOME/.pc-bridge/bridge/handlers/<이름>` (전체 경로 예: `$HOME/.pc-bridge/bridge/handlers/my-handler`)에 실행 파일을 만들면 됩니다. 규약:
 - 파일명: `[a-z0-9-]` 1~64자, 실행 비트 필요 (`chmod +x`)
 - 실행: `STDIN`으로 `params` JSON을 받고, `STDOUT` 마지막 줄에 `{"ok":bool,"message":...}` JSON 한 줄을 출력
 - 예: `handlers/naver-publish`, `handlers/echo-test` 참조
@@ -104,10 +109,12 @@ chmod 600 ~/.pc-bridge/bridge/state/bridge.env
 
 ```sh
 # 터널: 서버의 127.0.0.1:8930을 PC의 127.0.0.1:8930으로 연결 (기본 서버 호스트는 환경변수로 지정)
-PC_BRIDGE_SSH_HOST=your-server.example.com bash ~/.pc-bridge/bridge/pc-bridge-tunnel.sh &
+PC_BRIDGE_SSH_HOST=your-server.example.com bash $HOME/.pc-bridge/bridge/pc-bridge-tunnel.sh &
+# 전체 경로: $HOME/.pc-bridge/bridge/pc-bridge-tunnel.sh
 # tail 채널: 서버 큐를 따라가 핸들러 실행 (LaunchAgent로 항상 켜두기 권장)
-# ~/Library/LaunchAgents/com.papercompany.pc-bridge.plist 가 tail_channel.py를 KeepAlive로 실행
-launchctl load ~/Library/LaunchAgents/com.papercompany.pc-bridge.plist
+# 전체 경로: $HOME/.pc-bridge/tail_channel.py
+# LaunchAgent: $HOME/Library/LaunchAgents/com.papercompany.pc-bridge.plist 가 tail_channel.py를 KeepAlive로 실행
+launchctl load $HOME/Library/LaunchAgents/com.papercompany.pc-bridge.plist
 ```
 
 다른 서버에 붙이려면 `PC_BRIDGE_SSH_HOST`와 `PC_BRIDGE_QUEUE` 환경변수로 서버 호스트·큐 경로를 지정하면 됩니다. 기본값은 기존 배포 호환용으로 유지됩니다.
@@ -115,11 +122,13 @@ launchctl load ~/Library/LaunchAgents/com.papercompany.pc-bridge.plist
 ### 5. 확인
 
 ```sh
-# PC 로컬 직접 호출
+# PC 로컬 직접 호출 (전체 경로: http://127.0.0.1:8930/dispatch)
 curl -s http://127.0.0.1:8930/dispatch -H 'X-Papercompany-Webhook-Key: <키>' -d '{"handler":"echo-test","params":{"msg":"hi"}}'
 # → {"ok":true,"message":"echo"}
-# 서버 큐로 호출 (서버에서)
+# 서버 큐로 호출 (서버 전체 경로: /var/lib/paperwork/state/publish-queue/pending.jsonl)
 echo '{"handler":"echo-test","params":{"msg":"hi"}}' >> /var/lib/paperwork/state/publish-queue/pending.jsonl
+# PC 로그: $HOME/.pc-bridge/bridge/state/tail-channel.log 에 job received / job done 기록
+```
 # → PC tail 로그에 job received / job done 기록
 ```
 
