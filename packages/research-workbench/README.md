@@ -134,6 +134,6 @@ pnpm --filter @insightflo/paperclip-research-workbench build
 When testing against a real Vane service, use the operations scaffold:
 
 ```bash
-cd /Users/dev/Projects/ai/papercompany/your-ops-repo/services/vane
+cd /path/to/your-ops-repo/services/vane  # 예: $HOME/Projects/your-ops-repo/services/vane
 ./smoke-test.sh
 ```
