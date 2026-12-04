@@ -36,12 +36,12 @@ plugin key without activating this plugin worker.
 
 ## SDK snapshot
 
-This workspace keeps a local SDK/shared snapshot under `.paperclip-sdk/` so plugin packages can build and test without importing runtime source files directly:
+This workspace keeps a local SDK/shared snapshot under `.paperwork-sdk/` so plugin packages can build and test without importing runtime source files directly:
 
-- `.paperclip-sdk/plugin-sdk`
-- `.paperclip-sdk/shared`
+- `.paperwork-sdk/plugin-sdk`
+- `.paperwork-sdk/shared`
 
-Plugin packages currently reference those snapshots with `file:../../.paperclip-sdk/...` dependencies. For registry deployment, replace those with the published/private-registry versions that match the target runtime.
+Plugin packages currently reference those snapshots with `file:../../.paperwork-sdk/...` dependencies. For registry deployment, replace those with the published/private-registry versions that match the target runtime.
 
 ## Local development
 

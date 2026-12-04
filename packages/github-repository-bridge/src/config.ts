@@ -1,4 +1,4 @@
-import type { PluginConfigValidationResult } from "@paperclipai/plugin-sdk";
+import type { PluginConfigValidationResult } from "@paperwork/plugin-sdk";
 
 export interface GitHubRepositoryRoute {
   repository: string;

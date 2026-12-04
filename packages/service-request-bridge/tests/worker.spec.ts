@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import type { Agent, Company, Issue } from "@paperclipai/plugin-sdk";
-import { createTestHarness } from "@paperclipai/plugin-sdk/testing";
+import type { Agent, Company, Issue } from "@paperwork/plugin-sdk";
+import { createTestHarness } from "@paperwork/plugin-sdk/testing";
 import manifest from "../src/manifest.js";
 import worker from "../src/worker.js";
 import {

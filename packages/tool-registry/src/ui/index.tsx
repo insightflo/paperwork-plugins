@@ -4,7 +4,7 @@ import {
   usePluginData,
   usePluginToast,
   type PluginPageProps,
-} from "@paperclipai/plugin-sdk/ui";
+} from "@paperwork/plugin-sdk/ui";
 import {
   type CSSProperties,
   type FormEvent,

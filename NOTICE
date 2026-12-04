@@ -5,9 +5,9 @@ This repository as a whole is offered under the GNU Affero General Public
 License v3.0 only (SPDX: AGPL-3.0-only). See LICENSE for the full license
 text.
 
-The vendored SDK snapshots in `.paperclip-sdk/plugin-sdk`
-(`@paperclipai/plugin-sdk@1.0.0`) and `.paperclip-sdk/shared`
-(`@paperclipai/shared@0.3.1`) (84 tracked files) are derived from Paperclip
+The vendored SDK snapshots in `.paperwork-sdk/plugin-sdk`
+(`@paperwork/plugin-sdk@1.0.0`) and `.paperwork-sdk/shared`
+(`@paperwork/shared@0.3.1`) (84 tracked files) are derived from Paperclip
 (https://github.com/paperclipai/paperclip), Copyright (c) 2025 Paperclip AI,
 which is licensed under the MIT License. Those portions continue to be
 available to recipients under the MIT License, reproduced verbatim below.

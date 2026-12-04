@@ -20,7 +20,7 @@
  * GitHub mutation. Concurrent identical verdicts also publish exactly one
  * comment and block once.
  */
-import type { PluginContext } from "@paperclipai/plugin-sdk";
+import type { PluginContext } from "@paperwork/plugin-sdk";
 import type { GitHubBridgeConfig } from "./config.js";
 import { routeForRepository } from "./deploy-approvals.js";
 import {

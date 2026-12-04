@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { reconstructHttpResponse } from "../../../.paperclip-sdk/plugin-sdk/src/worker-rpc-host.ts";
+import { reconstructHttpResponse } from "../../../.paperwork-sdk/plugin-sdk/src/worker-rpc-host.ts";
 
 test("vendored plugin SDK reconstructs a bodyless 204 response", async () => {
   const response = reconstructHttpResponse({

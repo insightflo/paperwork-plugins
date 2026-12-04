@@ -1,4 +1,4 @@
-import { usePluginData, type PluginPageProps, type PluginSidebarProps } from "@paperclipai/plugin-sdk/ui";
+import { usePluginData, type PluginPageProps, type PluginSidebarProps } from "@paperwork/plugin-sdk/ui";
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { NODE_COLORS, PAGE_ROUTE } from "../constants.js";
 import type { AgentDetailSnapshot, GardenSnapshot, GraphEdge, GraphNode, HealthCard, MetaQuestion } from "../worker.js";

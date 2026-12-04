@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { createTestHarness } from "@paperclipai/plugin-sdk/testing";
-import { WORKFLOW_TOOL_EXECUTION_REQUEST_EVENT } from "@paperclipai/shared";
+import { createTestHarness } from "@paperwork/plugin-sdk/testing";
+import { WORKFLOW_TOOL_EXECUTION_REQUEST_EVENT } from "@paperwork/shared";
 import manifest from "../src/manifest.js";
 import plugin from "../src/worker.js";
 import { ACTION_KEYS } from "../src/constants.js";

@@ -1,4 +1,4 @@
-import type { PluginContext, PluginWebhookInput } from "@paperclipai/plugin-sdk";
+import type { PluginContext, PluginWebhookInput } from "@paperwork/plugin-sdk";
 import { requireBridgeConfig, type GitHubBridgeConfig, type GitHubRepositoryRoute } from "./config.js";
 import { parseGitHubDelivery, type GitHubChange } from "./delivery.js";
 import { verifyGitHubSignature } from "./signature.js";

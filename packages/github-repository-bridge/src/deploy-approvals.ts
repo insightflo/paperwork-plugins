@@ -4,7 +4,7 @@
  * drives the plugin host (entities, approvals, http, secrets, activity). The
  * approval is created ONLY once all required checks for the exact SHA pass.
  */
-import type { PluginContext } from "@paperclipai/plugin-sdk";
+import type { PluginContext } from "@paperwork/plugin-sdk";
 import type { GitHubBridgeConfig, GitHubRepositoryRoute, DeployApprovalsConfig } from "./config.js";
 import { GITHUB_API_USER_AGENT, mintGitHubAppInstallationToken } from "./github-app-auth.js";
 import type { PushDelivery, CommitCheck } from "./push-delivery.js";

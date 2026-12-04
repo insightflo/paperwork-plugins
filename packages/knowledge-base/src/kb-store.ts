@@ -1,4 +1,4 @@
-import type { PluginContext, PluginEntityRecord } from "@paperclipai/plugin-sdk";
+import type { PluginContext, PluginEntityRecord } from "@paperwork/plugin-sdk";
 import {
   DEFAULT_MAX_TOKEN_BUDGET,
   ENTITY_TYPES,
