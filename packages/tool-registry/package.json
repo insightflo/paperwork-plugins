@@ -1,6 +1,7 @@
 {
   "name": "@insightflo/paperclip-tool-registry",
   "version": "0.1.0",
+  "license": "AGPL-3.0-only",
   "description": "Paperclip plugin that wraps approved CLI tools and enforces per-agent allow-lists.",
   "type": "module",
   "private": true,

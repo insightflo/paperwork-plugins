@@ -1,6 +1,7 @@
 {
   "name": "@insightflo/paperclip-github-repository-bridge",
   "version": "0.3.0",
+  "license": "AGPL-3.0-only",
   "description": "GitHub repository intake bridge for Papercompany",
   "type": "module",
   "private": true,
