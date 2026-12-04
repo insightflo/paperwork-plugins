@@ -1,4 +1,4 @@
-import type { PluginContext, PluginEntityRecord } from "@paperclipai/plugin-sdk";
+import type { PluginContext, PluginEntityRecord } from "@paperwork/plugin-sdk";
 import { BRIDGE_DIRECTIONS, ENTITY_TYPES } from "./constants.js";
 
 export type BridgeDirection =

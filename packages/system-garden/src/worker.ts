@@ -1,4 +1,4 @@
-import { definePlugin, runWorker, type PluginContext } from "@paperclipai/plugin-sdk";
+import { definePlugin, runWorker, type PluginContext } from "@paperwork/plugin-sdk";
 import * as fs from "node:fs/promises";
 import * as path from "node:path";
 import { HEALTH_LABELS, HEALTH_THRESHOLDS, PLUGIN_DISPLAY_NAME } from "./constants.js";

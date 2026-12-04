@@ -9,7 +9,7 @@ import test from "node:test";
 // The adapter is imported from dist/ after build, same pattern as other tests.
 // ---------------------------------------------------------------------------
 
-import { createTestHarness } from "@paperclipai/plugin-sdk";
+import { createTestHarness } from "@paperwork/plugin-sdk";
 import manifest from "../dist/manifest.js";
 import { createVaneHeadlessAdapter, validateVaneBaseUrl } from "../dist/adapters/vane-headless.js";
 import { createScriptSearchAdapter } from "../dist/adapters/script-search.js";

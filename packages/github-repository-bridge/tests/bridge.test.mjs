@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import { createHmac } from "node:crypto";
 import test from "node:test";
-import { createTestHarness } from "@paperclipai/plugin-sdk/testing";
-import { pluginManifestV1Schema } from "@paperclipai/shared";
+import { createTestHarness } from "@paperwork/plugin-sdk/testing";
+import { pluginManifestV1Schema } from "@paperwork/shared";
 import manifest from "../src/manifest.ts";
 import plugin from "../src/worker.ts";
 

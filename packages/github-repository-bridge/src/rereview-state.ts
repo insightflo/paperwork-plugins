@@ -3,7 +3,7 @@
  * steward review-result path. Records are keyed by repository+PR+SHA so
  * webhook retries and concurrent deliveries deduplicate.
  */
-import type { PluginContext } from "@paperclipai/plugin-sdk";
+import type { PluginContext } from "@paperwork/plugin-sdk";
 import {
   REREVIEW_ENTITY,
   REREVIEW_ISSUE_ENTITY,

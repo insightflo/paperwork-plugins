@@ -5,7 +5,7 @@ import {
   type PluginHealthDiagnostics,
   type ToolResult,
   type ToolRunContext,
-} from "@paperclipai/plugin-sdk";
+} from "@paperwork/plugin-sdk";
 import {
   DEFAULT_MAX_RESULTS,
   DEFAULT_TIMEOUT_MS,

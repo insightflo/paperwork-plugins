@@ -1,4 +1,4 @@
-import type { PaperclipPluginManifestV1 } from "@paperclipai/plugin-sdk";
+import type { PaperclipPluginManifestV1 } from "@paperwork/plugin-sdk";
 import { PLUGIN_ID, PLUGIN_VERSION, TOOL_NAMES } from "./constants.js";
 
 const manifest: PaperclipPluginManifestV1 = {

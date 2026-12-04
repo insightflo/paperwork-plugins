@@ -1,7 +1,7 @@
 import { exec, execFile, spawn } from "node:child_process";
 import { homedir } from "node:os";
 import { promisify } from "node:util";
-import * as sharedConstants from "@paperclipai/shared/constants";
+import * as sharedConstants from "@paperwork/shared/constants";
 import {
   definePlugin,
   runWorker,
@@ -10,7 +10,7 @@ import {
   type PluginEvent,
   type ToolResult,
   type ToolRunContext,
-} from "@paperclipai/plugin-sdk";
+} from "@paperwork/plugin-sdk";
 import {
   ACTION_KEYS,
   DATA_KEYS,

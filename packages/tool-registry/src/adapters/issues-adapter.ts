@@ -1,5 +1,5 @@
-import type { PluginContext } from "@paperclipai/plugin-sdk";
-import type { Issue } from "@paperclipai/shared";
+import type { PluginContext } from "@paperwork/plugin-sdk";
+import type { Issue } from "@paperwork/shared";
 
 type IssuePatch = Partial<Pick<
   Issue,
