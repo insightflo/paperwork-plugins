@@ -1,4 +1,4 @@
-import type { PaperclipPluginManifestV1 } from "@paperclipai/plugin-sdk";
+import type { PaperclipPluginManifestV1 } from "@paperwork/plugin-sdk";
 
 const PLUGIN_ID = "paperclipai.system-garden";
 const PLUGIN_VERSION = "0.1.0";

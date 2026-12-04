@@ -5,7 +5,7 @@
  * `rereview-bridge.ts`. Kept as a focused module so the generic merge-approval
  * endpoint in `merge-approvals.ts` stays untouched.
  */
-import type { PluginContext, PluginWebhookInput } from "@paperclipai/plugin-sdk";
+import type { PluginContext, PluginWebhookInput } from "@paperwork/plugin-sdk";
 import { requireBridgeConfig } from "./config.js";
 import { verifyHmacSignature } from "./signature.js";
 

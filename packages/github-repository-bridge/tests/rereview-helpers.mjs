@@ -3,7 +3,7 @@
  * each test file under the 300-line split.
  */
 import { createHmac, generateKeyPairSync } from "node:crypto";
-import { createTestHarness } from "@paperclipai/plugin-sdk/testing";
+import { createTestHarness } from "@paperwork/plugin-sdk/testing";
 import manifest from "../src/manifest.ts";
 import plugin from "../src/worker.ts";
 

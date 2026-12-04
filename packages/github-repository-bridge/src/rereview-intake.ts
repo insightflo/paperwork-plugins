@@ -15,7 +15,7 @@
  *   never revived,
  * - comments are mirrored once and never parsed as authority.
  */
-import type { PluginContext } from "@paperclipai/plugin-sdk";
+import type { PluginContext } from "@paperwork/plugin-sdk";
 import type { GitHubBridgeConfig, GitHubRepositoryRoute, MergeApprovalsConfig } from "./config.js";
 import type { GitHubChange } from "./delivery.js";
 import {

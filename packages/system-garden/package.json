@@ -11,11 +11,11 @@
     "build": "node ./esbuild.config.mjs",
     "build:rollup": "rollup -c",
     "dev": "node ./esbuild.config.mjs --watch",
-    "dev:ui": "paperclip-plugin-dev-server --root . --ui-dir dist/ui --port 4177",
+    "dev:ui": "paperwork-plugin-dev-server --root . --ui-dir dist/ui --port 4177",
     "test": "vitest run --config ./vitest.config.ts",
     "typecheck": "tsc --noEmit"
   },
-  "paperclipPlugin": {
+  "paperworkPlugin": {
     "manifest": "./dist/manifest.js",
     "worker": "./dist/worker.js",
     "ui": "./dist/ui/"
@@ -30,7 +30,7 @@
   "author": "Insightflo",
   "license": "AGPL-3.0-only",
   "devDependencies": {
-    "@paperclipai/plugin-sdk": "file:../../.paperclip-sdk/plugin-sdk",
+    "@paperwork/plugin-sdk": "file:../../.paperwork-sdk/plugin-sdk",
     "@rollup/plugin-node-resolve": "^16.0.1",
     "@rollup/plugin-typescript": "^12.1.2",
     "@types/node": "^24.6.0",

@@ -1,4 +1,4 @@
-import type { PluginContext } from "@paperclipai/plugin-sdk";
+import type { PluginContext } from "@paperwork/plugin-sdk";
 
 const DIRECT_SHELL_PATTERNS: Array<{ pattern: RegExp; message: string }> = [
   {

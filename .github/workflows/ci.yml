@@ -40,8 +40,8 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Build Paperclip SDK
-        run: pnpm --filter @paperclipai/plugin-sdk build
+      - name: Build Paperwork SDK
+        run: pnpm --filter @paperwork/plugin-sdk build
 
       - name: Typecheck
         run: pnpm typecheck

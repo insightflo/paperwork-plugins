@@ -6,7 +6,7 @@
  * context. Kept as a focused module so `rereview-intake.ts` stays under the
  * 300-line source split.
  */
-import type { PluginContext } from "@paperclipai/plugin-sdk";
+import type { PluginContext } from "@paperwork/plugin-sdk";
 import type { GitHubRepositoryRoute } from "./config.js";
 import {
   normalizeSha,

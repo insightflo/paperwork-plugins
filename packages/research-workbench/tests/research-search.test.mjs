@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { createTestHarness } from "@paperclipai/plugin-sdk";
+import { createTestHarness } from "@paperwork/plugin-sdk";
 
 import manifest from "../dist/manifest.js";
 import { setAdapter } from "../dist/worker.js";

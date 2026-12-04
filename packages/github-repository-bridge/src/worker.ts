@@ -1,4 +1,4 @@
-import { definePlugin, runWorker, type PluginContext, type PluginEvent } from "@paperclipai/plugin-sdk";
+import { definePlugin, runWorker, type PluginContext, type PluginEvent } from "@paperwork/plugin-sdk";
 import { processGitHubWebhook } from "./bridge.js";
 import { validateBridgeConfig, requireBridgeConfig } from "./config.js";
 import { handleApprovalDecided, drainOutbox } from "./deploy-approvals.js";

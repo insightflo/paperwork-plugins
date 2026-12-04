@@ -31,8 +31,8 @@ import type {
   Goal,
   Approval,
   ApprovalType,
-} from "@paperclipai/shared";
-export type { PluginLauncherRenderContextSnapshot } from "@paperclipai/shared";
+} from "@paperwork/shared";
+export type { PluginLauncherRenderContextSnapshot } from "@paperwork/shared";
 
 import type {
   PluginEvent,

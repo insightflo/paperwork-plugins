@@ -4,7 +4,7 @@ import {
   usePluginData,
   type PluginPageProps,
   type PluginSidebarProps,
-} from "@paperclipai/plugin-sdk/ui";
+} from "@paperwork/plugin-sdk/ui";
 import {
   type CSSProperties,
   type FormEvent,

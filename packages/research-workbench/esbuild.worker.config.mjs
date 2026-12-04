@@ -7,7 +7,7 @@
 // [계약] tsc 빌드는 유지한다 — 테스트(dist/adapters/* 등 산출물)와 타입이 이걸 쓴다.
 //   이 스크립트는 tsc 직후 실행되어 dist/worker.js만 번들본으로 덮어쓴다.
 import esbuild from "esbuild";
-import { createPluginBundlerPresets } from "@paperclipai/plugin-sdk/bundlers";
+import { createPluginBundlerPresets } from "@paperwork/plugin-sdk/bundlers";
 
 const presets = createPluginBundlerPresets({ sourcemap: false });
 await esbuild.build(presets.esbuild.worker);

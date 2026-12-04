@@ -3,7 +3,7 @@ import {
   usePluginAction,
   usePluginData,
   type PluginWidgetProps,
-} from "@paperclipai/plugin-sdk/ui";
+} from "@paperwork/plugin-sdk/ui";
 import {
   type CSSProperties,
   type FormEvent,

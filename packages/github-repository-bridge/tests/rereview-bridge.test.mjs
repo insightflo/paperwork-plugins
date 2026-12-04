@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { pluginManifestV1Schema } from "@paperclipai/shared";
-import { createTestHarness } from "@paperclipai/plugin-sdk/testing";
+import { pluginManifestV1Schema } from "@paperwork/shared";
+import { createTestHarness } from "@paperwork/plugin-sdk/testing";
 import manifest from "../src/manifest.ts";
 import plugin from "../src/worker.ts";
 import { rereviewStateExternalId } from "../src/rereview.ts";

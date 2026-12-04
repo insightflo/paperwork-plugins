@@ -8,14 +8,14 @@
  * it therefore proceeds in shadow mode; only unprompted outbound mutations are
  * blocked by shadow mode.
  */
-import type { PluginContext, PluginWebhookInput } from "@paperclipai/plugin-sdk";
+import type { PluginContext, PluginWebhookInput } from "@paperwork/plugin-sdk";
 import type { GitHubBridgeConfig, GitHubRepositoryRoute, MergeApprovalsConfig, GitHubAppMergeAuth } from "./config.js";
 import { requireBridgeConfig } from "./config.js";
 import { routeForRepository } from "./deploy-approvals.js";
 import { DEPLOY_APPROVAL_TYPE } from "./deploy-checks.js";
 import { GITHUB_API_USER_AGENT, mintGitHubAppInstallationToken } from "./github-app-auth.js";
 import { verifyHmacSignature } from "./signature.js";
-import type { PluginEntityRecord } from "@paperclipai/plugin-sdk";
+import type { PluginEntityRecord } from "@paperwork/plugin-sdk";
 import {
   MERGE_APPROVAL_KIND,
   MERGE_REQUEST_ENTITY,

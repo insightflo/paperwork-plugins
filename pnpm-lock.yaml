@@ -21,9 +21,9 @@ importers:
         specifier: ^3.0.5
         version: 3.2.6(@types/node@24.13.2)(tsx@4.22.4)(yaml@2.9.0)
 
-  .paperclip-sdk/plugin-sdk:
+  .paperwork-sdk/plugin-sdk:
     dependencies:
-      '@paperclipai/shared':
+      '@paperwork/shared':
         specifier: file:../shared
         version: link:../shared
       react:
@@ -43,7 +43,7 @@ importers:
         specifier: ^5.7.3
         version: 5.9.3
 
-  .paperclip-sdk/shared:
+  .paperwork-sdk/shared:
     dependencies:
       zod:
         specifier: ^3.24.2
@@ -55,12 +55,12 @@ importers:
 
   packages/github-repository-bridge:
     dependencies:
-      '@paperclipai/plugin-sdk':
-        specifier: file:../../.paperclip-sdk/plugin-sdk
-        version: link:../../.paperclip-sdk/plugin-sdk
-      '@paperclipai/shared':
-        specifier: file:../../.paperclip-sdk/shared
-        version: link:../../.paperclip-sdk/shared
+      '@paperwork/plugin-sdk':
+        specifier: file:../../.paperwork-sdk/plugin-sdk
+        version: link:../../.paperwork-sdk/plugin-sdk
+      '@paperwork/shared':
+        specifier: file:../../.paperwork-sdk/shared
+        version: link:../../.paperwork-sdk/shared
     devDependencies:
       '@types/node':
         specifier: ^24.6.0
@@ -74,12 +74,12 @@ importers:
 
   packages/knowledge-base:
     dependencies:
-      '@paperclipai/plugin-sdk':
-        specifier: file:../../.paperclip-sdk/plugin-sdk
-        version: link:../../.paperclip-sdk/plugin-sdk
-      '@paperclipai/shared':
-        specifier: file:../../.paperclip-sdk/shared
-        version: link:../../.paperclip-sdk/shared
+      '@paperwork/plugin-sdk':
+        specifier: file:../../.paperwork-sdk/plugin-sdk
+        version: link:../../.paperwork-sdk/plugin-sdk
+      '@paperwork/shared':
+        specifier: file:../../.paperwork-sdk/shared
+        version: link:../../.paperwork-sdk/shared
     devDependencies:
       '@types/node':
         specifier: ^24.6.0
@@ -105,12 +105,12 @@ importers:
 
   packages/research-workbench:
     dependencies:
-      '@paperclipai/plugin-sdk':
-        specifier: file:../../.paperclip-sdk/plugin-sdk
-        version: link:../../.paperclip-sdk/plugin-sdk
-      '@paperclipai/shared':
-        specifier: file:../../.paperclip-sdk/shared
-        version: link:../../.paperclip-sdk/shared
+      '@paperwork/plugin-sdk':
+        specifier: file:../../.paperwork-sdk/plugin-sdk
+        version: link:../../.paperwork-sdk/plugin-sdk
+      '@paperwork/shared':
+        specifier: file:../../.paperwork-sdk/shared
+        version: link:../../.paperwork-sdk/shared
     devDependencies:
       '@types/node':
         specifier: ^24.6.0
@@ -127,12 +127,12 @@ importers:
 
   packages/service-request-bridge:
     dependencies:
-      '@paperclipai/plugin-sdk':
-        specifier: file:../../.paperclip-sdk/plugin-sdk
-        version: link:../../.paperclip-sdk/plugin-sdk
-      '@paperclipai/shared':
-        specifier: file:../../.paperclip-sdk/shared
-        version: link:../../.paperclip-sdk/shared
+      '@paperwork/plugin-sdk':
+        specifier: file:../../.paperwork-sdk/plugin-sdk
+        version: link:../../.paperwork-sdk/plugin-sdk
+      '@paperwork/shared':
+        specifier: file:../../.paperwork-sdk/shared
+        version: link:../../.paperwork-sdk/shared
     devDependencies:
       '@types/node':
         specifier: ^24.6.0
@@ -165,9 +165,9 @@ importers:
         specifier: ^3.33.1
         version: 3.34.0
     devDependencies:
-      '@paperclipai/plugin-sdk':
-        specifier: file:../../.paperclip-sdk/plugin-sdk
-        version: link:../../.paperclip-sdk/plugin-sdk
+      '@paperwork/plugin-sdk':
+        specifier: file:../../.paperwork-sdk/plugin-sdk
+        version: link:../../.paperwork-sdk/plugin-sdk
       '@rollup/plugin-node-resolve':
         specifier: ^16.0.1
         version: 16.0.3(rollup@4.62.0)
@@ -207,12 +207,12 @@ importers:
 
   packages/tool-registry:
     dependencies:
-      '@paperclipai/plugin-sdk':
-        specifier: file:../../.paperclip-sdk/plugin-sdk
-        version: link:../../.paperclip-sdk/plugin-sdk
-      '@paperclipai/shared':
-        specifier: file:../../.paperclip-sdk/shared
-        version: link:../../.paperclip-sdk/shared
+      '@paperwork/plugin-sdk':
+        specifier: file:../../.paperwork-sdk/plugin-sdk
+        version: link:../../.paperwork-sdk/plugin-sdk
+      '@paperwork/shared':
+        specifier: file:../../.paperwork-sdk/shared
+        version: link:../../.paperwork-sdk/shared
     devDependencies:
       '@types/node':
         specifier: ^24.6.0

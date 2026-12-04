@@ -1,5 +1,5 @@
 {
-  "name": "@paperclipai/plugin-sdk",
+  "name": "@paperwork/plugin-sdk",
   "version": "1.0.0",
   "description": "Stable public API for Paperclip plugins — worker-side context and UI bridge hooks",
   "license": "MIT",
@@ -52,6 +52,7 @@
     }
   },
   "bin": {
+    "paperwork-plugin-dev-server": "./dist/dev-cli.js",
     "paperclip-plugin-dev-server": "./dist/dev-cli.js"
   },
   "publishConfig": {
@@ -101,13 +102,13 @@
     "dist"
   ],
   "scripts": {
-    "build": "pnpm --filter @paperclipai/shared build && tsc",
+    "build": "pnpm --filter @paperwork/shared build && tsc",
     "clean": "rm -rf dist",
-    "typecheck": "pnpm --filter @paperclipai/shared build && tsc --noEmit",
+    "typecheck": "pnpm --filter @paperwork/shared build && tsc --noEmit",
     "dev:server": "tsx src/dev-cli.ts"
   },
   "dependencies": {
-    "@paperclipai/shared": "file:../shared",
+    "@paperwork/shared": "file:../shared",
     "zod": "^3.24.2"
   },
   "devDependencies": {

@@ -8,7 +8,7 @@
   "exports": {
     ".": "./src/index.ts"
   },
-  "paperclipPlugin": {
+  "paperworkPlugin": {
     "manifest": "./dist/manifest.js",
     "worker": "./dist/worker.js",
     "ui": "./dist/ui/"
@@ -19,8 +19,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@paperclipai/plugin-sdk": "file:../../.paperclip-sdk/plugin-sdk",
-    "@paperclipai/shared": "file:../../.paperclip-sdk/shared"
+    "@paperwork/plugin-sdk": "file:../../.paperwork-sdk/plugin-sdk",
+    "@paperwork/shared": "file:../../.paperwork-sdk/shared"
   },
   "devDependencies": {
     "esbuild": "^0.27.3",

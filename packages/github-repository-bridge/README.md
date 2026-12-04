@@ -226,7 +226,7 @@ JWT, exactly as for deploy dispatch.
 ## Verification
 
 ```bash
-pnpm --filter @paperclipai/plugin-sdk build
+pnpm --filter @paperwork/plugin-sdk build
 pnpm --filter @insightflo/paperclip-github-repository-bridge test
 pnpm --filter @insightflo/paperclip-github-repository-bridge typecheck
 pnpm --filter @insightflo/paperclip-github-repository-bridge build

@@ -3,7 +3,7 @@ import {
   runWorker,
   type PluginContext,
   type PluginEvent,
-} from "@paperclipai/plugin-sdk";
+} from "@paperwork/plugin-sdk";
 import {
   ACTION_KEYS,
   BRIDGE_DIRECTIONS,
