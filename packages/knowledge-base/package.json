@@ -1,6 +1,7 @@
 {
   "name": "@insightflo/paperclip-knowledge-base",
   "version": "0.1.0",
+  "license": "AGPL-3.0-only",
   "description": "Knowledge Base plugin for Paperclip - register company knowledge sources and grant agent-level access",
   "type": "module",
   "private": true,

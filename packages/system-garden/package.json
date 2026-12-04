@@ -27,8 +27,8 @@
     "kanban",
     "weekly-board"
   ],
-  "author": "Paperclip",
-  "license": "MIT",
+  "author": "Insightflo",
+  "license": "AGPL-3.0-only",
   "devDependencies": {
     "@paperclipai/plugin-sdk": "file:../../.paperclip-sdk/plugin-sdk",
     "@rollup/plugin-node-resolve": "^16.0.1",

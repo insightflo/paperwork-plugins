@@ -1,6 +1,7 @@
 {
   "name": "@insightflo/paperclip-research-workbench",
   "version": "0.1.0",
+  "license": "AGPL-3.0-only",
   "description": "Research Workbench plugin for Paperclip — self-running web search and evidence gathering",
   "type": "module",
   "private": true,
