@@ -18,7 +18,7 @@ export const DUCKDUCKGO_BASE_URL = "https://lite.duckduckgo.com/lite/";
 const DUCKDUCKGO_HTML_BASE_URL = "https://duckduckgo.com/html/";
 
 const MAX_DUCKDUCKGO_REDIRECTS = 3;
-const DIRECT_WEB_USER_AGENT = "Mozilla/5.0 (compatible; PaperclipResearchWorkbench/0.1; +https://paperwork.example.com)";
+const DIRECT_WEB_USER_AGENT = "Mozilla/5.0 (compatible; PaperworkResearchWorkbench/0.1; +https://github.com/insightflo/paperwork-plugins)";
 const DIRECT_WEB_HEADERS = {
   "User-Agent": DIRECT_WEB_USER_AGENT,
   Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
