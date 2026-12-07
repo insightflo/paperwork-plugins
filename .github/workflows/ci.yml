@@ -25,6 +25,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Check public repo hygiene
+        run: node scripts/check-public-repo-hygiene.mjs
+
       - name: Setup pnpm
         uses: pnpm/action-setup@v4
         with:
