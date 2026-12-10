@@ -1,5 +1,10 @@
 # Papercompany Plugins
 
+<p>
+  <a href="#license"><img src="https://img.shields.io/badge/license-AGPL--3.0-blue" alt="AGPL-3.0 License" /></a>
+  <a href="#license"><img src="https://img.shields.io/badge/commercial_license-available-f59e0b" alt="Commercial license available from InsightFlo" /></a>
+</p>
+
 > Repository: <https://github.com/insightflo/paperwork-plugins>
 
 Standalone development workspace for Papercompany/Paperclip plugins.
@@ -63,6 +68,16 @@ pnpm paperclipai plugin install ../paperwork-plugins/packages/research-workbench
 
 For production deployment, publish plugin packages to npm or a private npm-compatible registry, then install by package name through the runtime plugin manager.
 
+## Contributing
+
+We welcome contributions. Because this project is dual-licensed (AGPL-3.0 + commercial), pull requests require signing [CLA.md](CLA.md) by posting the sign-off comment on your first PR — see [CONTRIBUTING.md](CONTRIBUTING.md) for the CLA sign-off instructions and verification workflow.
+
 ## License
 
-AGPL-3.0-only. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+[GNU Affero General Public License v3.0](LICENSE) (`AGPL-3.0-only`) — free to use, modify, and self-host, including commercially, provided you comply with the AGPL. In practice that means **if you run a modified version as a network service, you must offer its complete source to those users**.
+
+**Commercial license available.** If AGPL copyleft does not fit your product — closed-source redistribution, embedded distribution, or hosted use without publishing your modifications — InsightFlo offers a separate [Commercial License](LICENSE-COMMERCIAL.md). Contact [inflo@insightflo.si](mailto:inflo@insightflo.si).
+
+Copyright 2026 InsightFlo (https://github.com/insightflo/paperwork-plugins)
+
+The vendored SDK snapshots in `.paperwork-sdk/` derive from Paperclip ([paperclipai/paperclip](https://github.com/paperclipai/paperclip)), copyright 2025 Paperclip AI, and remain available under the MIT License — see [NOTICE](NOTICE).
