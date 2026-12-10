@@ -28,6 +28,9 @@ jobs:
       - name: Check public repo hygiene
         run: node scripts/check-public-repo-hygiene.mjs
 
+      - name: Run CLA workflow tests
+        run: node --test scripts/cla-workflow.test.mjs
+
       - name: Setup pnpm
         uses: pnpm/action-setup@v4
         with:
